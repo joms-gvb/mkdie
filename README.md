@@ -38,7 +38,7 @@ Before you begin, ensure you have the following installed:
     sudo apt install build-essential clang tcc
     ```
   - **Fedora**: 
-    ```bash
+    ```
     sudo dnf install gcc clang tcc
     ```
   - **macOS**: Install Xcode Command Line Tools with:
@@ -56,23 +56,27 @@ Before you begin, ensure you have the following installed:
 2. **Navigate to the project directory**:
    ```bash
     cd mkdie
+   ```
 3. ** Compile the Code:** If you have make, you can simply run:
    ```bash
    make
+   ```
    The default target in the Makefile is set to use GCC.
    Alternativley, you can manually compile it using;
    ```bash
    gcc mkdie.c -o mkdie
-   If you did use the Makefile, the compiled program will be in path/to/mkdie/bin/
+   ```
+   If you did use the Makefile, the compiled program will be in `path/to/mkdie/bin/`
 
 ### Running the Tool
 After compiling, you can run the tool using the following command pattern:
 ```bash
 ./mkdie <dir_name>
+```
 Replace `<dir_name>` with the name you want for your directory and file. For example:
 ```bash
 ./mkdie examplename
-
+```
 This command will create a directory named dead_examplename, and within that directory, it will create a file 
 dead_examplename containing simple ASCII art. 
 
