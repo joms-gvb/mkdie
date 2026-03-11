@@ -13,7 +13,6 @@ This provides a humorous twist for those who mistype the common `mkdir` command.
 - [Code Overview](#code-overview)
 - [Contributing](#contributing)
 - [License](#license)
-- [Acknowledgments](#acknowledgments)
 
 ### Features
 
