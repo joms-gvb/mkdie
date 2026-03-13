@@ -2,7 +2,7 @@
 
 `mkdie` is a simple command-line tool written in C that creates a directory as well as an ASCII art file within
 that directory. The tool is designed to generate a file at the path `dirname/filename`, where both `dirname` and
-`filename` are the same user-provided argument. The `dirname' and the `filename` are prefixed by `dead_`.
+`filename` are the same user-provided argument. The `dirname` and the `filename` are prefixed by `dead_`.
 This provides a humorous twist for those who mistype the common `mkdir` command. 
 
 ## Table of Contents
@@ -76,8 +76,8 @@ Replace `<dir_name>` with the name you want for your directory and file. For exa
 ```bash
 ./mkdie examplename
 ```
-This command will create a directory named dead_examplename, and within that directory, it will create a file 
-dead_examplename containing simple ASCII art. 
+This command will create a directory named `dead_examplename`, and within that directory, it will create a file 
+`dead_examplename` containing simple ASCII art. 
 
 ### Troubleshooting
 
@@ -91,7 +91,7 @@ it's accessible in your PATH.
 1. Fork the repository.
 2. Create a new branch (```git checkout -b feature-branch```).
 3. Make your changes.
-4. Commit your changes (```git commit -m 'Add new features' or 'Fix typos' etc. ).
+4. Commit your changes (```git commit -m 'Add new features' or 'Fix typos' etc. ```).
 5. Push to the branch (```git push origin feature-branch```).
 6. Open a pull request.
 
