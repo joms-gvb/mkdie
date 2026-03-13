@@ -10,8 +10,11 @@ TARGET = $(BIN_DIR)/mkdie
 
 all: $(TARGET)
 
-$(TARGET): $(SRCS)
-	$(CC) -o $@ $^
+$(BIN_DIR):
+	mkdir -p $@
+
+$(TARGET): $(BIN_DIR) $(SRCS)
+	$(CC) -o $@ $(filter-out $(BIN_DIR),$^)
 
 tcc: CC = tcc
 
@@ -23,6 +26,6 @@ clang: $(TARGET)
 
 
 clean:
-	rm -f $(TARGET)
+	rm -rf $(BIN_DIR)
 
 .PHONY: all clean
